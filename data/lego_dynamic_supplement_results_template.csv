@@ -1,0 +1,5 @@
+scene,method,expname,status,train_time_s,speedup_vs_progressive,psnr,ssim,lpips,final_depth,final_rays,final_leaves,final_deep_leaves,final_coarse_leaves,notes
+Lego,D7 dynamic prune@3 every1,lego_l7_prune3_dynamic_every1_e18,pending,,,,,,,,,,"update every epoch; tau_split=0.015"
+Lego,D7 dynamic prune@3 every6,lego_l7_prune3_dynamic_every6_e18,pending,,,,,,,,,,"update every 6 epochs; tau_split=0.015"
+Lego,D7 dynamic prune@3 every3 split010,lego_l7_prune3_dynamic_every3_split010_e18,pending,,,,,,,,,,"tau_split=0.010; update every 3 epochs"
+Lego,D7 dynamic prune@3 every3 split020,lego_l7_prune3_dynamic_every3_split020_e18,pending,,,,,,,,,,"tau_split=0.020; update every 3 epochs"

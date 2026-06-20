@@ -1,0 +1,10 @@
+scene,method,expname,found_dir,train_time_s,psnr,ssim,lpips,final_rays,leaf_num,deep_leaf_num,coarse_leaf_num,dynamic_update_every,dynamic_split_metric,dynamic_split_added_epoch18,dynamic_pruned_epoch18,train_rgb_mse_epoch18,status
+Chair,Static soft pruning,chair_l7_prune001_static_e18,,,,,,,,,,,,,,,missing_or_partial
+Chair,Split-only mean-std,chair_l7_prune001_dynamic_splitonly_meanstd_e18,,,,,,,,,,,,,,,missing_or_partial
+Ficus,Static soft pruning,ficus_l7_prune001_static_e18,,,,,,,,,,,,,,,missing_or_partial
+Ficus,Split-only mean-std,ficus_l7_prune001_dynamic_splitonly_meanstd_e18,,,,,,,,,,,,,,,missing_or_partial
+Lego,Split-only mean,lego_l7_prune001_dynamic_splitonly_mean_e18,,,,,,,,,,,,,,,missing_or_partial
+Lego,Split-only max,lego_l7_prune001_dynamic_splitonly_max_e18,,,,,,,,,,,,,,,missing_or_partial
+Lego,Split-only mean-std every1,lego_l7_prune001_dynamic_splitonly_meanstd_e18,D:\sanweizhi\Fast-Learning-NeRF-main 2\Fast-Learning-NeRF-main\paper_materials\vis_data\lego_l7_prune001_dynamic_splitonly_meanstd_e18\logs\lego_l7_prune001_dynamic_splitonly_meanstd_e18,,,,,8690942,188494,176412,12082,1,mean_std,411,0,0.00129598,missing_or_partial
+Lego,Split-only mean-std every3,lego_l7_prune001_dynamic_splitonly_meanstd_every3_e18,,,,,,,,,,,,,,,missing_or_partial
+Lego,Split-only mean-std every6,lego_l7_prune001_dynamic_splitonly_meanstd_every6_e18,,,,,,,,,,,,,,,missing_or_partial

@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Environments
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Large experiment artifacts
+logs/
+**/logs/
+**/logs_*/
+**/renderonly_*/
+**/testset_*/
+**/trainset_*/
+**/*.tar
+**/*.tar.gz
+**/*.7z
+**/*.zip
+**/*.pkl
+**/*.pth
+**/*.pt
+**/*.ckpt
+
+# Datasets
+data/nerf_synthetic/
+data/nerf_datasets/
+code/nerf-ours/data/
+
+# Local/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+

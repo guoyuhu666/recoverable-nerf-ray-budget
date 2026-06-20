@@ -1,0 +1,7 @@
+method,train_time_s,psnr,ssim,lpips,final_rays,leaf_num,deep_leaf_num,coarse_leaf_num,dynamic_update_every,dynamic_split_loss_thres,dynamic_split_added_epoch18,dynamic_pruned_epoch18,train_rgb_mse_epoch18,notes
+D7 dynamic every1 split015,9023.9,30.8216842055,0.9581201530,0.0497470993,7249167,135472,129784,5688,1,0.015,27,84,0.00151309,frequent dynamic update
+D7 dynamic every6 split015,8988.5,30.7430196426,0.9575298882,0.0502339289,7289029,136153,130668,5485,6,0.015,0,372,0.00150574,sparse dynamic update
+D7 dynamic every3 split010,8992.6,30.7435843721,0.9577601910,0.0496083301,7275282,135940,130396,5544,3,0.010,12,258,0.00150814,more sensitive split threshold
+D7 dynamic every3 split020,8971.8,30.6827623966,0.9574399090,0.0511833572,7273783,135925,130368,5557,3,0.020,0,222,0.00152009,conservative split threshold
+D7 dynamic every1 prune001 split015,9451.3,30.9091797946,0.9585074806,0.0495603061,7455744,143938,136344,7594,1,0.015,57,225,0.00149584,quality-prioritized conservative warmup pruning threshold
+D7 static prune001,9563.8,30.9898079473,0.9594597077,0.0462975094,8344319,172357,164976,7381,0,,0,0,0.00134654,conservative static soft pruning without dynamic update

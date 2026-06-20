@@ -1,0 +1,3 @@
+method,epochs,total_time_s,avg_rays,final_rays,final_leaf_num,final_deep_leaf_num,final_coarse_leaf_num,final_train_rgb_mse,psnr_equiv_db,speedup_vs_baseline_percent,avg_ray_reduction_vs_baseline_percent,final_mse_increase_vs_baseline_percent,psnr_equiv_drop_vs_baseline_db
+NeRF++ baseline e18,18,13085.245,8000000.0,8000000,100,100,0,0.00152213,28.1755,,,,
+NeRF++ split-only mean-std e18,18,11517.891,6919718.4,8000000,21622,20876,746,0.00160872,27.9352,11.98,13.50,5.69,0.2403

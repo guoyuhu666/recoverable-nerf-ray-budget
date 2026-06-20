@@ -1,0 +1,6 @@
+scene,method,train_time_s,psnr,ssim,lpips,final_depth,final_rays,leaf_num,deep_leaf_num,coarse_leaf_num
+Lego,Progressive e18,12381.3,31.0939,0.9611,0.0437,7,16000000,196102,175432,20670
+Lego,Soft pruning e18 depth-5,8595.9,30.7415,0.9581,0.0493,5,8612000,12358,10824,1534
+Lego,Soft pruning e18 depth-7,7825.7,30.6120,0.9564,0.0500,7,7543624,144991,139296,5695
+Lego,D7 dynamic prune@1 every3,8231.6,30.6673,0.9564,0.0544,7,7409216,141106,134608,6498
+Lego,D7 dynamic prune@3 every3,9082.3,30.8282,0.9582,0.0514,11,7269662,135868,130304,5564

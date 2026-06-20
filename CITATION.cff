@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software artifact, please cite the associated paper once available."
+title: "Recoverable image-space ray-budget allocation for NeRF training"
+authors:
+  - family-names: Guo
+    given-names: Yuhu
+  - family-names: Wu
+    given-names: Wei
+repository-code: "https://github.com/TO_BE_FILLED/recoverable-nerf-ray-budget"
+date-released: "2026-06-20"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Recoverable image-space ray-budget allocation for representation-agnostic NeRF training acceleration"
+  authors:
+    - family-names: Guo
+      given-names: Yuhu
+    - family-names: Wu
+      given-names: Wei
+  journal: "The Visual Computer"
+  year: 2026
+  notes: "Manuscript under revision; replace this record with final bibliographic metadata after publication."

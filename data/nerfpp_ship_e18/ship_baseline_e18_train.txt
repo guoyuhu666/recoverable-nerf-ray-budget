@@ -1,0 +1,350 @@
+2026-06-19 19:48:49,211 [INFO] root: Command Line Args:   --config configs/blender_synthetic/ship_baseline_e18.txt --basedir /root/Fast-Learning-NeRF-main/paper_materials/mandatory_experiments/nerfpp_logs --no_reload
+Config File (configs/blender_synthetic/ship_baseline_e18.txt):
+  datadir:           ./data/nerfpp_blender
+  scene:             ship
+  expname:           blender_ship_baseline_e18
+  ckpt_path:         None
+  testskip:          1
+  N_iters:           500001
+  N_rand:            1024
+  batch_size:        4096
+  lrate:             0.0005
+  lrate_decay_factor:0.1
+  lrate_decay_steps: 50000000
+  cascade_level:     2
+  cascade_samples:   64,128
+  chunk_size:        8192
+  det:               False
+  max_freq_log2:     10
+  max_freq_log2_viewdirs:4
+  netdepth:          8
+  netwidth:          256
+  use_viewdirs:      True
+  i_img:             2000
+  i_print:           100
+  i_weights:         5000
+  n_epoch:           18
+  rays_downscale:    2
+  subdivide_thres:   0.01
+  subdivide_every:   400
+  init_level:        1
+  randSamp_perc:     1.0
+Defaults:
+  --dset_name:       Truck
+  --prune_after_epoch:0
+  --prune_loss_thres:0.015
+  --coarse_ray_ratio:0.0
+  --coarse_min_rays: 10
+  --dynamic_update_after_epoch:0
+  --dynamic_update_every:3
+  --dynamic_merge_loss_thres:0.005
+  --dynamic_split_loss_thres:0.015
+  --dynamic_split_metric:mean
+  --dynamic_split_std_weight:1.0
+  --dynamic_split_max_depth:1
+  --render_splits:   test
+  --world_size:      -1
+  --lambda_autoexpo: 1.0
+
+2026-06-19 19:48:49,289 [INFO] root: Using # gpus: 1
+2026-06-19 19:48:49,370 [INFO] root: gpu_mem: 25262096384
+2026-06-19 19:48:49,370 [INFO] root: setting batch size according to 24G gpu
+2026-06-19 19:48:49,371 [INFO] root: raw intrinsics_files: 100
+2026-06-19 19:48:49,372 [INFO] root: raw pose_files: 100
+2026-06-19 19:48:49,372 [INFO] root: raw img_files: 100
+2026-06-19 19:48:52,426 [INFO] root: Split train, # views: 100
+2026-06-19 19:48:53,759 [INFO] root: Found ckpts: []
+init QuadTrees...
+  0%|          | 0/100 [00:00<?, ?it/s]100%|██████████| 100/100 [00:00<00:00, 127797.20it/s]
+100 QuadTrees created.
+**********************************************
+**********************************************
+Epoch 1
+**********************************************
+**********************************************
+generating rays...
+[ WARN:14@6.824] global loadsave.cpp:1089 imwrite_ Unsupported depth image for selected encoder is fallbacked to CV_8U.
+generating rays finished. cost time: 1.19s.
+training rays num: 8000000
+2026-06-19 19:48:57//iter 0: level1/loss 0.1723, level1/psnr 7.6364, level2/loss 0.1723, level2/psnr 7.6359
+2026-06-19 19:51:26//iter 400: level1/loss 0.0122, level1/psnr 19.1487, level2/loss 0.0100, level2/psnr 19.9876
+2026-06-19 19:53:56//iter 800: level1/loss 0.0101, level1/psnr 19.9395, level2/loss 0.0075, level2/psnr 21.2715
+2026-06-19 19:56:25//iter 1200: level1/loss 0.0095, level1/psnr 20.2202, level2/loss 0.0068, level2/psnr 21.6650
+2026-06-19 19:58:54//iter 1600: level1/loss 0.0102, level1/psnr 19.9278, level2/loss 0.0060, level2/psnr 22.1914
+2026-06-19 20:01:05//total: 1954 iters.
+quadtree stats: leaves=100, deep=100, coarse=0, train_rgb_mse=0.01157891
+one step finished. cost time: 730s.
+**********************************************
+**********************************************
+Epoch 2
+**********************************************
+**********************************************
+generating rays...
+generating rays finished. cost time: 1.31s.
+training rays num: 8000000
+2026-06-19 20:01:07//iter 0: level1/loss 0.0091, level1/psnr 20.4061, level2/loss 0.0057, level2/psnr 22.4745
+2026-06-19 20:03:36//iter 400: level1/loss 0.0084, level1/psnr 20.7576, level2/loss 0.0049, level2/psnr 23.1021
+2026-06-19 20:06:05//iter 800: level1/loss 0.0151, level1/psnr 18.2171, level2/loss 0.0048, level2/psnr 23.1587
+2026-06-19 20:08:35//iter 1200: level1/loss 0.0079, level1/psnr 21.0084, level2/loss 0.0049, level2/psnr 23.1315
+2026-06-19 20:11:05//iter 1600: level1/loss 0.0077, level1/psnr 21.1224, level2/loss 0.0047, level2/psnr 23.2383
+2026-06-19 20:13:16//total: 1954 iters.
+quadtree stats: leaves=100, deep=100, coarse=0, train_rgb_mse=0.00485639
+one step finished. cost time: 731s.
+**********************************************
+**********************************************
+Epoch 3
+**********************************************
+**********************************************
+generating rays...
+generating rays finished. cost time: 1.31s.
+training rays num: 8000000
+2026-06-19 20:13:18//iter 0: level1/loss 0.0080, level1/psnr 20.9460, level2/loss 0.0042, level2/psnr 23.7672
+2026-06-19 20:15:47//iter 400: level1/loss 0.0077, level1/psnr 21.1270, level2/loss 0.0039, level2/psnr 24.1346
+2026-06-19 20:18:16//iter 800: level1/loss 0.0075, level1/psnr 21.2271, level2/loss 0.0042, level2/psnr 23.7662
+2026-06-19 20:20:45//iter 1200: level1/loss 0.0082, level1/psnr 20.8682, level2/loss 0.0038, level2/psnr 24.2505
+2026-06-19 20:23:14//iter 1600: level1/loss 0.0078, level1/psnr 21.0867, level2/loss 0.0034, level2/psnr 24.6381
+2026-06-19 20:25:25//total: 1954 iters.
+quadtree stats: leaves=100, deep=100, coarse=0, train_rgb_mse=0.00376706
+one step finished. cost time: 728s.
+**********************************************
+**********************************************
+Epoch 4
+**********************************************
+**********************************************
+generating rays...
+generating rays finished. cost time: 1.28s.
+training rays num: 8000000
+2026-06-19 20:25:27//iter 0: level1/loss 0.0083, level1/psnr 20.7964, level2/loss 0.0043, level2/psnr 23.6945
+2026-06-19 20:27:56//iter 400: level1/loss 0.0078, level1/psnr 21.0988, level2/loss 0.0032, level2/psnr 24.9516
+2026-06-19 20:30:25//iter 800: level1/loss 0.0071, level1/psnr 21.4977, level2/loss 0.0030, level2/psnr 25.2453
+2026-06-19 20:32:54//iter 1200: level1/loss 0.0074, level1/psnr 21.3256, level2/loss 0.0028, level2/psnr 25.5103
+2026-06-19 20:35:23//iter 1600: level1/loss 0.0065, level1/psnr 21.8615, level2/loss 0.0030, level2/psnr 25.2279
+2026-06-19 20:37:35//total: 1954 iters.
+quadtree stats: leaves=100, deep=100, coarse=0, train_rgb_mse=0.00313240
+one step finished. cost time: 729s.
+**********************************************
+**********************************************
+Epoch 5
+**********************************************
+**********************************************
+generating rays...
+generating rays finished. cost time: 1.34s.
+training rays num: 8000000
+2026-06-19 20:37:37//iter 0: level1/loss 0.0068, level1/psnr 21.6689, level2/loss 0.0029, level2/psnr 25.3882
+2026-06-19 20:40:06//iter 400: level1/loss 0.0069, level1/psnr 21.6255, level2/loss 0.0033, level2/psnr 24.8242
+2026-06-19 20:42:35//iter 800: level1/loss 0.0067, level1/psnr 21.7606, level2/loss 0.0025, level2/psnr 26.1037
+2026-06-19 20:45:04//iter 1200: level1/loss 0.0058, level1/psnr 22.3694, level2/loss 0.0025, level2/psnr 26.0276
+2026-06-19 20:47:33//iter 1600: level1/loss 0.0064, level1/psnr 21.9664, level2/loss 0.0026, level2/psnr 25.8112
+2026-06-19 20:49:45//total: 1954 iters.
+quadtree stats: leaves=100, deep=100, coarse=0, train_rgb_mse=0.00280290
+one step finished. cost time: 730s.
+**********************************************
+**********************************************
+Epoch 6
+**********************************************
+**********************************************
+generating rays...
+generating rays finished. cost time: 1.33s.
+training rays num: 8000000
+2026-06-19 20:49:47//iter 0: level1/loss 0.0067, level1/psnr 21.7329, level2/loss 0.0028, level2/psnr 25.4658
+2026-06-19 20:52:16//iter 400: level1/loss 0.0062, level1/psnr 22.0790, level2/loss 0.0025, level2/psnr 25.9821
+2026-06-19 20:54:45//iter 800: level1/loss 0.0062, level1/psnr 22.0590, level2/loss 0.0026, level2/psnr 25.8759
+2026-06-19 20:57:14//iter 1200: level1/loss 0.0070, level1/psnr 21.5240, level2/loss 0.0024, level2/psnr 26.1178
+2026-06-19 20:59:42//iter 1600: level1/loss 0.0075, level1/psnr 21.2544, level2/loss 0.0030, level2/psnr 25.2392
+2026-06-19 21:01:53//total: 1954 iters.
+quadtree stats: leaves=100, deep=100, coarse=0, train_rgb_mse=0.00253736
+one step finished. cost time: 727s.
+**********************************************
+**********************************************
+Epoch 7
+**********************************************
+**********************************************
+generating rays...
+generating rays finished. cost time: 1.29s.
+training rays num: 8000000
+2026-06-19 21:01:55//iter 0: level1/loss 0.0063, level1/psnr 21.9928, level2/loss 0.0022, level2/psnr 26.6050
+2026-06-19 21:04:24//iter 400: level1/loss 0.0069, level1/psnr 21.6041, level2/loss 0.0026, level2/psnr 25.8338
+2026-06-19 21:06:52//iter 800: level1/loss 0.0063, level1/psnr 21.9827, level2/loss 0.0026, level2/psnr 25.9038
+2026-06-19 21:09:21//iter 1200: level1/loss 0.0078, level1/psnr 21.0713, level2/loss 0.0026, level2/psnr 25.9316
+2026-06-19 21:11:49//iter 1600: level1/loss 0.0070, level1/psnr 21.5179, level2/loss 0.0024, level2/psnr 26.2428
+2026-06-19 21:13:59//total: 1954 iters.
+quadtree stats: leaves=100, deep=100, coarse=0, train_rgb_mse=0.00233907
+one step finished. cost time: 726s.
+**********************************************
+**********************************************
+Epoch 8
+**********************************************
+**********************************************
+generating rays...
+generating rays finished. cost time: 1.32s.
+training rays num: 8000000
+2026-06-19 21:14:02//iter 0: level1/loss 0.0062, level1/psnr 22.1092, level2/loss 0.0021, level2/psnr 26.6908
+2026-06-19 21:16:30//iter 400: level1/loss 0.0056, level1/psnr 22.5141, level2/loss 0.0022, level2/psnr 26.5708
+2026-06-19 21:18:59//iter 800: level1/loss 0.0052, level1/psnr 22.8355, level2/loss 0.0025, level2/psnr 25.9584
+2026-06-19 21:21:27//iter 1200: level1/loss 0.0053, level1/psnr 22.7445, level2/loss 0.0021, level2/psnr 26.6911
+2026-06-19 21:23:56//iter 1600: level1/loss 0.0048, level1/psnr 23.1533, level2/loss 0.0019, level2/psnr 27.1807
+2026-06-19 21:26:07//total: 1954 iters.
+quadtree stats: leaves=100, deep=100, coarse=0, train_rgb_mse=0.00222924
+one step finished. cost time: 727s.
+**********************************************
+**********************************************
+Epoch 9
+**********************************************
+**********************************************
+generating rays...
+generating rays finished. cost time: 1.28s.
+training rays num: 8000000
+2026-06-19 21:26:09//iter 0: level1/loss 0.0049, level1/psnr 23.0867, level2/loss 0.0021, level2/psnr 26.8558
+2026-06-19 21:28:37//iter 400: level1/loss 0.0049, level1/psnr 23.1124, level2/loss 0.0021, level2/psnr 26.7894
+2026-06-19 21:31:05//iter 800: level1/loss 0.0048, level1/psnr 23.1715, level2/loss 0.0023, level2/psnr 26.4682
+2026-06-19 21:33:33//iter 1200: level1/loss 0.0047, level1/psnr 23.2607, level2/loss 0.0020, level2/psnr 26.9738
+2026-06-19 21:36:01//iter 1600: level1/loss 0.0042, level1/psnr 23.7404, level2/loss 0.0018, level2/psnr 27.3783
+2026-06-19 21:38:11//total: 1954 iters.
+quadtree stats: leaves=100, deep=100, coarse=0, train_rgb_mse=0.00210912
+one step finished. cost time: 724s.
+**********************************************
+**********************************************
+Epoch 10
+**********************************************
+**********************************************
+generating rays...
+generating rays finished. cost time: 1.32s.
+training rays num: 8000000
+2026-06-19 21:38:13//iter 0: level1/loss 0.0039, level1/psnr 24.0891, level2/loss 0.0018, level2/psnr 27.3494
+2026-06-19 21:40:41//iter 400: level1/loss 0.0051, level1/psnr 22.8834, level2/loss 0.0022, level2/psnr 26.6143
+2026-06-19 21:43:09//iter 800: level1/loss 0.0047, level1/psnr 23.3149, level2/loss 0.0019, level2/psnr 27.2826
+2026-06-19 21:45:36//iter 1200: level1/loss 0.0043, level1/psnr 23.7090, level2/loss 0.0017, level2/psnr 27.7494
+2026-06-19 21:48:04//iter 1600: level1/loss 0.0050, level1/psnr 22.9961, level2/loss 0.0024, level2/psnr 26.1983
+2026-06-19 21:50:14//total: 1954 iters.
+quadtree stats: leaves=100, deep=100, coarse=0, train_rgb_mse=0.00200106
+one step finished. cost time: 723s.
+**********************************************
+**********************************************
+Epoch 11
+**********************************************
+**********************************************
+generating rays...
+generating rays finished. cost time: 1.27s.
+training rays num: 8000000
+2026-06-19 21:50:17//iter 0: level1/loss 0.0041, level1/psnr 23.8296, level2/loss 0.0017, level2/psnr 27.6364
+2026-06-19 21:52:45//iter 400: level1/loss 0.0044, level1/psnr 23.5438, level2/loss 0.0019, level2/psnr 27.2351
+2026-06-19 21:55:14//iter 800: level1/loss 0.0040, level1/psnr 23.9414, level2/loss 0.0019, level2/psnr 27.3256
+2026-06-19 21:57:42//iter 1200: level1/loss 0.0044, level1/psnr 23.5296, level2/loss 0.0017, level2/psnr 27.7610
+2026-06-19 22:00:10//iter 1600: level1/loss 0.0042, level1/psnr 23.7770, level2/loss 0.0017, level2/psnr 27.6836
+2026-06-19 22:02:21//total: 1954 iters.
+quadtree stats: leaves=100, deep=100, coarse=0, train_rgb_mse=0.00189296
+one step finished. cost time: 726s.
+**********************************************
+**********************************************
+Epoch 12
+**********************************************
+**********************************************
+generating rays...
+generating rays finished. cost time: 1.27s.
+training rays num: 8000000
+2026-06-19 22:02:23//iter 0: level1/loss 0.0048, level1/psnr 23.1470, level2/loss 0.0021, level2/psnr 26.7830
+2026-06-19 22:04:51//iter 400: level1/loss 0.0043, level1/psnr 23.6386, level2/loss 0.0019, level2/psnr 27.1751
+2026-06-19 22:07:19//iter 800: level1/loss 0.0039, level1/psnr 24.0988, level2/loss 0.0017, level2/psnr 27.5860
+2026-06-19 22:09:47//iter 1200: level1/loss 0.0040, level1/psnr 23.9978, level2/loss 0.0019, level2/psnr 27.1452
+2026-06-19 22:12:14//iter 1600: level1/loss 0.0045, level1/psnr 23.4817, level2/loss 0.0022, level2/psnr 26.5269
+2026-06-19 22:14:24//total: 1954 iters.
+quadtree stats: leaves=100, deep=100, coarse=0, train_rgb_mse=0.00182140
+one step finished. cost time: 723s.
+**********************************************
+**********************************************
+Epoch 13
+**********************************************
+**********************************************
+generating rays...
+generating rays finished. cost time: 1.29s.
+training rays num: 8000000
+2026-06-19 22:14:27//iter 0: level1/loss 0.0038, level1/psnr 24.1900, level2/loss 0.0018, level2/psnr 27.4362
+2026-06-19 22:16:55//iter 400: level1/loss 0.0037, level1/psnr 24.3193, level2/loss 0.0018, level2/psnr 27.5082
+2026-06-19 22:19:24//iter 800: level1/loss 0.0040, level1/psnr 23.9563, level2/loss 0.0016, level2/psnr 27.8382
+2026-06-19 22:21:53//iter 1200: level1/loss 0.0041, level1/psnr 23.9204, level2/loss 0.0017, level2/psnr 27.7312
+2026-06-19 22:24:21//iter 1600: level1/loss 0.0040, level1/psnr 24.0135, level2/loss 0.0020, level2/psnr 26.9622
+2026-06-19 22:26:32//total: 1954 iters.
+quadtree stats: leaves=100, deep=100, coarse=0, train_rgb_mse=0.00175770
+one step finished. cost time: 727s.
+**********************************************
+**********************************************
+Epoch 14
+**********************************************
+**********************************************
+generating rays...
+generating rays finished. cost time: 1.27s.
+training rays num: 8000000
+2026-06-19 22:26:34//iter 0: level1/loss 0.0040, level1/psnr 24.0271, level2/loss 0.0019, level2/psnr 27.1331
+2026-06-19 22:29:02//iter 400: level1/loss 0.0035, level1/psnr 24.5586, level2/loss 0.0019, level2/psnr 27.1992
+2026-06-19 22:31:30//iter 800: level1/loss 0.0034, level1/psnr 24.6540, level2/loss 0.0016, level2/psnr 27.8700
+2026-06-19 22:33:58//iter 1200: level1/loss 0.0033, level1/psnr 24.8153, level2/loss 0.0016, level2/psnr 27.9711
+2026-06-19 22:36:26//iter 1600: level1/loss 0.0035, level1/psnr 24.5713, level2/loss 0.0018, level2/psnr 27.4111
+2026-06-19 22:38:37//total: 1954 iters.
+quadtree stats: leaves=100, deep=100, coarse=0, train_rgb_mse=0.00168981
+one step finished. cost time: 724s.
+**********************************************
+**********************************************
+Epoch 15
+**********************************************
+**********************************************
+generating rays...
+generating rays finished. cost time: 1.29s.
+training rays num: 8000000
+2026-06-19 22:38:39//iter 0: level1/loss 0.0040, level1/psnr 24.0214, level2/loss 0.0017, level2/psnr 27.6506
+2026-06-19 22:41:07//iter 400: level1/loss 0.0037, level1/psnr 24.3290, level2/loss 0.0016, level2/psnr 27.8238
+2026-06-19 22:43:35//iter 800: level1/loss 0.0033, level1/psnr 24.8649, level2/loss 0.0014, level2/psnr 28.4083
+2026-06-19 22:46:03//iter 1200: level1/loss 0.0038, level1/psnr 24.2306, level2/loss 0.0017, level2/psnr 27.8013
+2026-06-19 22:48:31//iter 1600: level1/loss 0.0039, level1/psnr 24.0876, level2/loss 0.0019, level2/psnr 27.3009
+2026-06-19 22:50:42//total: 1954 iters.
+quadtree stats: leaves=100, deep=100, coarse=0, train_rgb_mse=0.00164011
+one step finished. cost time: 724s.
+**********************************************
+**********************************************
+Epoch 16
+**********************************************
+**********************************************
+generating rays...
+generating rays finished. cost time: 1.32s.
+training rays num: 8000000
+2026-06-19 22:50:44//iter 0: level1/loss 0.0034, level1/psnr 24.6206, level2/loss 0.0017, level2/psnr 27.8201
+2026-06-19 22:53:12//iter 400: level1/loss 0.0040, level1/psnr 24.0273, level2/loss 0.0016, level2/psnr 28.0723
+2026-06-19 22:55:41//iter 800: level1/loss 0.0038, level1/psnr 24.2062, level2/loss 0.0015, level2/psnr 28.3104
+2026-06-19 22:58:10//iter 1200: level1/loss 0.0040, level1/psnr 23.9576, level2/loss 0.0016, level2/psnr 27.9744
+2026-06-19 23:00:39//iter 1600: level1/loss 0.0037, level1/psnr 24.3444, level2/loss 0.0016, level2/psnr 27.9173
+2026-06-19 23:02:49//total: 1954 iters.
+quadtree stats: leaves=100, deep=100, coarse=0, train_rgb_mse=0.00159145
+one step finished. cost time: 727s.
+**********************************************
+**********************************************
+Epoch 17
+**********************************************
+**********************************************
+generating rays...
+generating rays finished. cost time: 1.28s.
+training rays num: 8000000
+2026-06-19 23:02:52//iter 0: level1/loss 0.0039, level1/psnr 24.0665, level2/loss 0.0017, level2/psnr 27.7293
+2026-06-19 23:05:20//iter 400: level1/loss 0.0038, level1/psnr 24.2468, level2/loss 0.0018, level2/psnr 27.5309
+2026-06-19 23:07:48//iter 800: level1/loss 0.0033, level1/psnr 24.8602, level2/loss 0.0016, level2/psnr 27.8261
+2026-06-19 23:10:16//iter 1200: level1/loss 0.0037, level1/psnr 24.3752, level2/loss 0.0015, level2/psnr 28.2073
+2026-06-19 23:12:44//iter 1600: level1/loss 0.0032, level1/psnr 24.9838, level2/loss 0.0016, level2/psnr 28.0903
+2026-06-19 23:14:54//total: 1954 iters.
+quadtree stats: leaves=100, deep=100, coarse=0, train_rgb_mse=0.00155464
+one step finished. cost time: 724s.
+**********************************************
+**********************************************
+Epoch 18
+**********************************************
+**********************************************
+generating rays...
+last epoch: use all rays to train.
+generating rays finished. cost time: 1.08s.
+training rays num: 8000000
+2026-06-19 23:14:56//iter 0: level1/loss 0.0036, level1/psnr 24.4394, level2/loss 0.0015, level2/psnr 28.3767
+2026-06-19 23:17:24//iter 400: level1/loss 0.0031, level1/psnr 25.0454, level2/loss 0.0014, level2/psnr 28.6705
+2026-06-19 23:19:52//iter 800: level1/loss 0.0032, level1/psnr 24.9202, level2/loss 0.0014, level2/psnr 28.3877
+2026-06-19 23:22:21//iter 1200: level1/loss 0.0036, level1/psnr 24.4936, level2/loss 0.0015, level2/psnr 28.1583
+2026-06-19 23:24:49//iter 1600: level1/loss 0.0034, level1/psnr 24.7168, level2/loss 0.0016, level2/psnr 27.8841
+2026-06-19 23:27:00//total: 1954 iters.
+quadtree stats: leaves=100, deep=100, coarse=0, train_rgb_mse=0.00152213
+one step finished. cost time: 725s.
+[W619 23:27:01.720073347 AllocatorConfig.cpp:28] Warning: PYTORCH_CUDA_ALLOC_CONF is deprecated, use PYTORCH_ALLOC_CONF instead (function operator())

@@ -1,0 +1,4 @@
+method,train_time_s_logged,psnr,ssim,lpips,epoch17_rays,final_rays,leaf_num,deep_leaf_num,coarse_leaf_num,train_rgb_mse_epoch18,notes
+D7 dynamic every1 split015 + final refine,5752.6,30.4317478291,0.9555973077,0.0496369766,7251423,16000000,135493,129832,5661,0.00078345,logged time is resume-only; final full-ray refine lowered test quality
+Stability soft pruning w025,8725.7,30.7593041061,0.9580896473,0.0476014292,7325150,7325150,137404,132288,5116,0.00149942,mean+0.25*std pruning; same final structure as w050
+Stability soft pruning w050,8721.3,30.7593041061,0.9580896473,0.0476014292,7325150,7325150,137404,132288,5116,0.00149942,mean+0.50*std pruning; same final structure as w025

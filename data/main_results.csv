@@ -1,0 +1,12 @@
+scene,method,expname,train_time_s,psnr,ssim,lpips,notes
+Lego,Progressive baseline,lego_progressive_sub1_e4,3375.9,28.2706999349,0.9283308911,0.0815104991,short progressive baseline with init_level=2 and subdivide_every=1
+Lego,Dense level-5,baseline_half_l5_dense4,3452.3,28.1538049218,0.9268602157,0.0829354250,level-5 dense upper-reference
+Lego,Proposed,l5_soft_w1_t010_r020,2300.4,27.9196339327,0.9226944661,0.0939932552,init_level=5 prune_after_epoch=1 thres=0.010 coarse_ratio=0.20
+Chair,Progressive baseline,chair_progressive_sub1_e4,3279.3,30.2904067102,0.9487294579,0.0720460039,short progressive baseline with init_level=2 and subdivide_every=1
+Chair,Dense level-5,chair_baseline_half_l5_dense4,3388.1,30.3299364930,0.9489694524,0.0759408644,level-5 dense upper-reference
+Chair,Proposed,chair_l5_soft_w1_t005_r020,2109.8,29.9846194787,0.9447574663,0.0797217363,init_level=5 prune_after_epoch=1 thres=0.005 coarse_ratio=0.20
+Ficus,Progressive baseline,ficus_progressive_sub1_e4,3289.0,26.4492343664,0.9397307706,0.0720295334,short progressive baseline with init_level=2 and subdivide_every=1
+Ficus,Dense level-5,ficus_baseline_half_l5_dense4,3379.7,26.3927273428,0.9393559194,0.0744386910,level-5 dense upper-reference
+Ficus,Proposed,ficus_l5_soft_w1_t00037_r030,2299.3,26.2118925129,0.9362363005,0.0824768806,init_level=5 prune_after_epoch=1 thres=0.00037 coarse_ratio=0.30
+Drums,Progressive baseline,drums_progressive_sub1_e4_v2,3389.9,23.8727096387,0.9049506545,0.1146630636,short progressive baseline with init_level=2 and subdivide_every=1
+Drums,Proposed,drums_l5_soft_w1_t005_r020,2517.6,23.7525085557,0.9018827987,0.1274458596,init_level=5 prune_after_epoch=1 thres=0.005 coarse_ratio=0.20

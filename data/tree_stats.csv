@@ -1,0 +1,9 @@
+scene,method,final_leaf_num,deep_leaf_num,coarse_leaf_num
+Lego,Progressive baseline,6298,6264,34
+Lego,Proposed,12358,10824,1534
+Chair,Progressive baseline,5773,5564,209
+Chair,Proposed,10456,8804,1652
+Ficus,Progressive baseline,5953,5804,149
+Ficus,Proposed,11101,9200,1901
+Drums,Progressive baseline,6238,6184,54
+Drums,Proposed,15727,13872,1855

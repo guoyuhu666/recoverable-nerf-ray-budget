@@ -1,0 +1,33 @@
+scene,method,epoch,rays_million,epoch_seconds
+Lego,Progressive baseline,1,16.00000,821.784
+Lego,Progressive baseline,2,16.00000,822.235
+Lego,Progressive baseline,3,15.66034,799.308
+Lego,Progressive baseline,4,16.00000,818.390
+Lego,Proposed,1,16.00000,836.952
+Lego,Proposed,2,8.61200,449.279
+Lego,Proposed,3,8.61200,449.805
+Lego,Proposed,4,8.61200,449.340
+Chair,Progressive baseline,1,16.00000,820.882
+Chair,Progressive baseline,2,16.00000,819.883
+Chair,Progressive baseline,3,13.91209,709.127
+Chair,Progressive baseline,4,16.00000,815.659
+Chair,Proposed,1,16.00000,823.882
+Chair,Proposed,2,7.60200,391.158
+Chair,Proposed,3,7.60200,390.524
+Chair,Proposed,4,7.60200,390.663
+Ficus,Progressive baseline,1,16.00000,815.004
+Ficus,Progressive baseline,2,16.00000,814.724
+Ficus,Progressive baseline,3,14.51149,735.592
+Ficus,Progressive baseline,4,16.00000,811.041
+Ficus,Proposed,1,16.00000,826.418
+Ficus,Proposed,2,8.82500,450.798
+Ficus,Proposed,3,8.82500,450.662
+Ficus,Proposed,4,8.82500,450.677
+Drums,Progressive baseline,1,16.00000,826.894
+Drums,Progressive baseline,2,16.00000,824.112
+Drums,Progressive baseline,3,15.46054,795.024
+Drums,Progressive baseline,4,16.00000,823.154
+Drums,Proposed,1,16.00000,833.687
+Drums,Proposed,2,10.13600,521.809
+Drums,Proposed,3,10.13600,522.745
+Drums,Proposed,4,10.13600,522.420
