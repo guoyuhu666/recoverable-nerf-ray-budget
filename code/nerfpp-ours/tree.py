@@ -43,7 +43,7 @@ class QuadTreeNode:
         :param img: [h, w, 3]
         :return:
         """
-        # TODO：如果划分的块面积小于一个像素点^2，怎么办？
+        # Clamp continuous node bounds to valid integer pixel indices.
         x0 = math.ceil(self.x0)
         x1 = math.floor(self.x1)
         y0 = math.ceil(self.y0)
@@ -521,7 +521,7 @@ class QuadTreeManager:
                 }))
 
         pool = threadpool.ThreadPool(7)
-        # TODO: v3非整数点采样，v3_1整数点采样
+        # Use integer pixel sampling for reproducible ray selection.
         # requests = threadpool.makeRequests(gen_rays_v3_subThread, thread_vars)
         requests = threadpool.makeRequests(gen_rays_v3_1_subThread, thread_vars)
         [pool.putRequest(req) for req in requests]
@@ -624,7 +624,7 @@ class QuadTreeManager:
                 leaf_i_idx = torch.where(img_i_leaves == leaf_i)
                 leaf_i_loss = img_i_loss[leaf_i_idx]
                 # 如果块内的平均loss大于阈值，进行一次划分
-                # TODO 最小loss结果会如何？
+        # Split leaves whose accumulated reconstruction error exceeds the threshold.
                 if leaf_i_loss.mean() > thres:
                     assert self.childrens[img_i][leaf_i].children == []
                     # 只有当这个叶子节点是最底层叶子节点时才细分。不然细分的话也没什么用
@@ -769,7 +769,6 @@ def gen_rays_v3_1_subThread(manager: QuadTreeManager, root: QuadTree, tree_id: i
 
     # debug，看一下采样点的分布情况
     if debug:
-        # TODO
         if tree_id == 18:
             manager.visualize_split_and_sample_points(tree_id, all_normalized_pixel)
 
@@ -797,7 +796,7 @@ def adjust_tree_subThread(manager: QuadTreeManager, img_i: int, result_leaf_id: 
         leaf_i_idx = torch.where(img_i_leaves == leaf_i)
         leaf_i_loss = img_i_loss[leaf_i_idx]
         # 如果块内的平均loss大于阈值，进行一次划分
-        # TODO 最小loss结果会如何？
+                # Split leaves whose accumulated reconstruction error exceeds the threshold.
         if leaf_i_loss.mean() > thres:
             assert children[leaf_i].children == []
             # 只有当这个叶子节点是最底层叶子节点时才细分。不然细分的话也没什么用

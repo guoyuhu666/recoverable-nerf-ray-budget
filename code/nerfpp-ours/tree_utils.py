@@ -109,9 +109,7 @@ class RaySampler():
                     # one_level_ret += [all_selected_rgb, all_selected_dir, all_selected_origin, torch.cat(all_selected_pixel, 0)]
                     # one_level_ret += [all_selected_rgb, all_selected_dir, all_selected_origin]
                     one_img_ret.append(all_selected_pixel)
-                    # break   # TODO
                 all_ret.append(one_img_ret)
-                # break   # TODO
 
             with open(pkl_filename, 'wb') as f:
                 pickle.dump(all_ret, f)

@@ -99,7 +99,7 @@ def load_data_split(basedir, scene, split, skip=1, try_load_min_depth=True, only
                                                   mask_path=mask_files[i],
                                                   min_depth_path=mindepth_files[i],
                                                   max_depth=max_depth,
-                                                  resolution_level=2))      # TODO:分辨率降低一倍！
+                                                  resolution_level=2))      # Half-resolution probe setting.
 
     logger.info('Split {}, # views: {}'.format(split, cam_cnt))
 
