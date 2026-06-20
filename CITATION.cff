@@ -6,8 +6,8 @@ authors:
     given-names: Yuhu
   - family-names: Wu
     given-names: Wei
-repository-code: "https://github.com/TO_BE_FILLED/recoverable-nerf-ray-budget"
-date-released: "2026-06-20"
+repository-code: "https://github.com/guoyuhu666/recoverable-nerf-ray-budget"
+date-released: "2026-06-21"
 license: MIT
 preferred-citation:
   type: article

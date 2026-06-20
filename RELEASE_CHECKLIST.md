@@ -2,10 +2,10 @@
 
 Before linking this repository in the manuscript:
 
-- [ ] Create an empty public GitHub repository.
+- [x] Create an empty public GitHub repository.
 - [ ] Push this directory as the repository root.
-- [ ] Replace `https://github.com/TO_BE_FILLED/recoverable-nerf-ray-budget`
-      in `CITATION.cff` with the real repository URL.
+- [x] Set `https://github.com/guoyuhu666/recoverable-nerf-ray-budget`
+      as the repository URL in `CITATION.cff`.
 - [ ] Create a versioned GitHub release, for example `v1.0-tvc-resubmission`.
 - [ ] Archive the release on Zenodo if a DOI is required.
 - [ ] Replace every manuscript placeholder
