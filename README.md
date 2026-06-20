@@ -12,7 +12,11 @@ diagnostic figures and rerun scripts used in the revised manuscript.
 
 - `code/nerf-ours/`: NeRF training code with the image-space quadtree sampler,
   soft pruning and split-only recovery logic.
-- `configs/`: Blender-synthetic scene configuration files.
+- `code/nerfpp-ours/`: NeRF++-style training code used for the supplemental
+  Ship transfer probe, with the same warm-up pruning and split-only recovery
+  controller integrated into its ray-sampling path.
+- `configs/`: Blender-synthetic scene configuration files, including the
+  NeRF++-style Ship transfer-probe configs under `configs/nerfpp-blender-ship/`.
 - `data/`: processed CSV tables used by the manuscript, including runtime
   breakdowns, sensitivity/Pareto summaries, repeated-seed summaries and the
   NeRF++-style Ship transfer-probe summary.
@@ -112,6 +116,17 @@ The manuscript experiment queues are provided in:
 scripts/run_tvc_mandatory_experiments.sh
 scripts/run_tvc_mandatory_experiments.ps1
 ```
+
+Supplemental NeRF++-style Ship transfer probe:
+
+```bash
+bash scripts/run_nerfpp_ship_transfer.sh /path/to/nerf_synthetic/ship
+```
+
+This command first converts the Blender synthetic Ship scene into the normalized
+NeRF++-style directory layout, then runs the 18-epoch baseline and split-only
+mean-standard-deviation recovery configurations used for the transfer-probe
+summary in `data/tvc_nerfpp_ship_e18_summary_20260620.csv`.
 
 Processed summaries can be regenerated from completed logs using:
 

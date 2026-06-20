@@ -1,0 +1,58 @@
+### INPUT
+datadir = ./data/nerfpp_blender
+scene = ship
+expname = blender_ship_splitonly_meanstd_aligned_probe_e4
+basedir = ./logs
+config = None
+ckpt_path = None
+no_reload = False
+testskip = 1
+
+### TRAINING
+N_iters = 500001
+N_rand = 1024
+batch_size = 4096
+lrate = 0.0005
+lrate_decay_factor = 0.1
+lrate_decay_steps = 50000000
+
+### CASCADE
+cascade_level = 2
+cascade_samples = 64,128
+
+### TESTING
+chunk_size = 8192
+
+### RENDERING
+det = False
+max_freq_log2 = 10
+max_freq_log2_viewdirs = 4
+netdepth = 8
+netwidth = 256
+use_viewdirs = True
+
+### CONSOLE AND TENSORBOARD
+i_img = 2000
+i_print = 100
+i_weights = 5000
+
+### RECOVERABLE RAY-BUDGET ALLOCATION, NERF-OURS THRESHOLD-ALIGNED
+n_epoch = 4
+rays_downscale = 2
+subdivide_every = 0
+subdivide_thres = 0.001
+init_level = 5
+randSamp_perc = 1.0
+prune_after_epoch = 1
+prune_loss_thres = 0.001
+coarse_ray_ratio = 0.20
+coarse_min_rays = 10
+dynamic_tree_update = True
+dynamic_update_after_epoch = 2
+dynamic_update_every = 1
+dynamic_merge_loss_thres = 0.005
+dynamic_split_only = True
+dynamic_split_loss_thres = 0.001
+dynamic_split_metric = mean_std
+dynamic_split_std_weight = 1.0
+dynamic_split_max_depth = 1

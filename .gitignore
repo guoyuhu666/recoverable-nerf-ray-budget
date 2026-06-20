@@ -30,10 +30,10 @@ logs/
 data/nerf_synthetic/
 data/nerf_datasets/
 code/nerf-ours/data/
+code/nerfpp-ours/data/
 
 # Local/editor files
 .DS_Store
 Thumbs.db
 .idea/
 .vscode/
-
