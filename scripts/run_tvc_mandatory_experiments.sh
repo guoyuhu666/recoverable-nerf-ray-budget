@@ -6,9 +6,9 @@ PYTHON_BIN="${PYTHON_BIN:-python}"
 ALLOW_LOW_MEMORY_GPU="${ALLOW_LOW_MEMORY_GPU:-0}"
 
 case "$MODE" in
-  runtime|seeds|sensitivity|all) ;;
+  runtime|seeds|sensitivity|cross_scene_baselines|all) ;;
   *)
-    echo "Usage: bash paper_materials/scripts/run_tvc_mandatory_experiments.sh [runtime|seeds|sensitivity|all]"
+    echo "Usage: bash paper_materials/scripts/run_tvc_mandatory_experiments.sh [runtime|seeds|sensitivity|cross_scene_baselines|all]"
     exit 1
     ;;
 esac
@@ -178,11 +178,61 @@ run_sensitivity() {
     --randSamp_perc 1.0
 }
 
+run_scene_progressive_job() {
+  local scene="$1"
+  local expname="tvc_crossscene_${scene}_progressive_e18_seed0"
+  local train_out="$STDOUT_DIR/${expname}_train.txt"
+  local render_out="$STDOUT_DIR/${expname}_render.txt"
+  local done_file="$BASE_DIR/${expname}.done"
+
+  if [[ -f "$done_file" && "${FORCE:-0}" != "1" ]]; then
+    echo "Skipping completed job: $expname"
+    return
+  fi
+
+  echo "Running cross-scene progressive baseline: $expname"
+  (cd "$NERF_DIR" && PYTHONUNBUFFERED=1 "$PYTHON_BIN" run_nerf.py \
+    --config "configs/${scene}.txt" \
+    --datadir "data/nerf_datasets/nerf_synthetic/${scene}" \
+    --basedir "$BASE_DIR" \
+    --no_reload \
+    --profile_runtime \
+    --half_res \
+    --N_rand 4096 \
+    --N_samples 64 \
+    --N_importance 128 \
+    --seed 0 \
+    --expname "$expname" \
+    --n_epoch 18 \
+    --init_level 2 \
+    --subdivide_every 3 \
+    --subdivide_thres 0.001 \
+    --randSamp_perc 1.0) >"$train_out" 2>&1
+
+  echo "Rendering test set: $expname"
+  (cd "$NERF_DIR" && "$PYTHON_BIN" run_nerf.py \
+    --config "configs/${scene}.txt" \
+    --datadir "data/nerf_datasets/nerf_synthetic/${scene}" \
+    --basedir "$BASE_DIR" \
+    --expname "$expname" \
+    --half_res \
+    --render_only \
+    --render_test) >"$render_out" 2>&1
+
+  printf "%s\t%s\t%s\n" "$(date -Iseconds)" "cross_scene_baselines" "$expname" >"$done_file"
+}
+
+run_cross_scene_baselines() {
+  run_scene_progressive_job chair
+  run_scene_progressive_job ficus
+}
+
 case "$MODE" in
   runtime) run_runtime ;;
   seeds) run_seeds ;;
   sensitivity) run_sensitivity ;;
-  all) run_runtime; run_seeds; run_sensitivity ;;
+  cross_scene_baselines) run_cross_scene_baselines ;;
+  all) run_runtime; run_seeds; run_sensitivity; run_cross_scene_baselines ;;
 esac
 
 echo "Experiment queue finished. Logs: $BASE_DIR"

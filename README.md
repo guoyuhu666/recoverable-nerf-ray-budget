@@ -117,6 +117,13 @@ scripts/run_tvc_mandatory_experiments.sh
 scripts/run_tvc_mandatory_experiments.ps1
 ```
 
+Additional Chair/Ficus progressive-baseline runs for cross-scene rendering
+comparison can be launched with:
+
+```bash
+bash scripts/run_tvc_mandatory_experiments.sh cross_scene_baselines
+```
+
 Supplemental NeRF++-style Ship transfer probe:
 
 ```bash
